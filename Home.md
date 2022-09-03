@@ -2,4 +2,4 @@
   <h1>Naipy 문서에 오신것을 환영합니다!</h1>
 </div>
 
-[Docs](https://naipy.notion.site/7191b549843f40e99098a57ce1663d1f)
+[Docs](https://naipy.notion.site/Naipy-3c332c562b5f42059c48b783b5b59528)
